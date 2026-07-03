@@ -1,6 +1,6 @@
 :root
 {
-    --main-c:#fdd72d;
+    --main-c:#bec4bf;
     --border-r:.2rem;
 }
 
@@ -41,6 +41,7 @@ ul,li
     background-color: var(--main-c);
     padding: .5rem 1rem;
     border-radius: var(--border-r);
+    text-decoration: none;
 }
 
 h1
@@ -154,6 +155,33 @@ h3
 }
 
 /** Servicios Section**/
+
+.services-grid 
+{
+    display: grid;
+
+    grid-template-columns: repeat(2, 1fr);
+
+    gap: 2rem;
+}
+
+.service-card 
+{
+    background: white;
+
+    border-radius: 12px;
+
+    padding: 2rem;
+
+    text-align: center;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,.1);
+}
+.service-icon
+{
+    height: auto;
+    width: 80px;
+}
 
 .wrap-servicios-section
 {
