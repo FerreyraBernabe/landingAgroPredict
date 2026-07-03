@@ -63,16 +63,37 @@ h3
 .header-landing
 {
     display: flex;
-    justify-content: center;
-    background: #f2f2f2;
-    padding: 0.25rem;
+    align-items: center;
+    justify-content: flex-start;
+    background: #f7f3e6;
+    padding: 1rem;
 }
 
 .logo-header
 {
-    max-width: 35px;
-    height: 100%;
-    width: 100%;
+    /**max-width: 50px;**/
+    height: auto;
+    width: 80px;
+}
+
+.company-info
+{
+    display: flex;
+    flex-direction: column;
+    margin-left: 1rem;
+}
+
+.company-name
+{
+    margin: 0;
+    font-size: 2rem;
+}
+
+.company-slogan 
+{
+    margin: 0;
+    color: #666;
+    font-size: 0.9rem;
 }
 
 .hero-section
@@ -113,13 +134,14 @@ h3
     flex-flow: row wrap;
     justify-content: center;
     align-items: center;
+    background-color: #f7f3e6;
 }
 
 .logo-brand
 {
     width: 200px;
-    padding: 1rem 2rem;
-    filter: grayscale(1);
+    padding: 1rem 3rem;
+    filter: grayscale(5);
 }
 
 /** Wrap Title**/
